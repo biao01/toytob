@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - 我的网站</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="/" class="logo" aria-label="返回首页">
+        <!-- 有图片时用：<img src="assets/images/logo.png" alt="公司Logo"> -->
+        <img src="assets/images/logo/logo.png" alt="公司Logo">
+        <!--
+        <span class="logo-mark">LOGO</span>
+        -->
+        <span class="logo-text">ToyToB</span>
+      </a>
+
+      <!-- 导航 + 联系方式（移动端折叠为抽屉） -->
+      <div class="header-nav" id="headerNav">
+        <nav class="main-nav" aria-label="主导航">
+          <ul class="nav-list">
+            <li><a href="#" class="is-active">首页</a></li>
+            <li><a href="#">产品</a></li>
+            <li><a href="#">资质</a></li>
+            <li><a href="#">实力</a></li>
+            <li><a href="#">政策</a></li>
+            <li><a href="#">询盘</a></li>
+            <li><a href="#">博客</a></li>
+          </ul>
+        </nav>
+
+        <div class="contact-info">
+          <a href="mailto:info@example.com">
+            <span class="contact-label">邮箱：</span>billzheng169@gmail.com
+          </a>
+          <a href="tel:+8619128298846">
+            <span class="contact-label">电话：</span>+86 191 2829 8846
+          </a>
+        </div>
+      </div>
+
+      <!-- 汉堡按钮（仅移动端/平板显示） -->
+      <button class="menu-toggle" type="button"
+              aria-label="打开菜单" aria-expanded="false" aria-controls="headerNav">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <h1>页面内容区域</h1>
+      <p>这里放首页的主体内容。</p>
+    </div>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

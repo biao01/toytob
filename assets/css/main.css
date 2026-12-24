@@ -1,0 +1,236 @@
+/* ========== 基础变量 ========== */
+:root {
+    --header-height: 64px;
+    --color-primary: #0b5fff;
+    --color-text: #0B3B75;/*#1f2329*/
+    --color-muted: #646a73;
+    --color-border: #e5e6eb;
+    --color-bg: #ffffff;
+    --container-max: 1200px;
+    --radius: 8px;
+  }
+  
+  @media (min-width: 1024px) {
+    :root { --header-height: 72px; }
+  }
+  
+  /* ========== Reset ========== */
+  *, *::before, *::after { box-sizing: border-box; }
+  
+  html { -webkit-text-size-adjust: 100%; }
+  
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: var(--color-text);
+    background: var(--color-bg);
+    line-height: 1.6;
+  }
+  
+  body.nav-open { overflow: hidden; }
+  
+  a { color: inherit; text-decoration: none; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  img { max-width: 100%; display: block; }
+  
+  /* ========== 容器 ========== */
+  .container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+  
+  @media (min-width: 768px) {
+    .container { padding: 0 24px; }
+  }
+  
+  /* ========== Header ========== */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #fff;
+    border-bottom: 1px solid var(--color-border);
+  }
+  
+  .header-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: var(--header-height);
+  }
+  
+  /* Logo */
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    font-weight: 700;
+    font-size: 18px;
+  }
+  
+  .logo img { height: 36px; width: auto; }
+  
+  .logo-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: var(--color-primary);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  
+  /* ========== 导航抽屉（移动端默认） ========== */
+  .header-nav {
+    position: fixed;
+    inset: var(--header-height) 0 0 0;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 20px 16px;
+    background: #fff;
+    overflow-y: auto;
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform .25s ease, visibility .25s ease;
+  }
+  
+  .header-nav.is-open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+  
+  /* 导航列表 */
+  .nav-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .nav-list a {
+    display: block;
+    padding: 12px 14px;
+    border-radius: var(--radius);
+    font-size: 15px;
+    color: var(--color-text);
+    transition: background .2s, color .2s;
+  }
+  
+  .nav-list a:hover {
+    background: #f2f3f5;
+    color: var(--color-primary);
+  }
+  
+  .nav-list a.is-active {
+    color: var(--color-primary);
+    font-weight: 600;
+  }
+  
+  /* 联系方式 */
+  .contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-border);
+    font-size: 14px;
+    color: var(--color-muted);
+  }
+  
+  .contact-info a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--color-muted);
+    word-break: break-all;
+  }
+  
+  .contact-info a:hover { color: var(--color-primary); }
+  
+  .contact-label { color: var(--color-text); font-weight: 600; }
+  
+  /* ========== 汉堡按钮 ========== */
+  .menu-toggle {
+    margin-left: auto;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: #fff;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    cursor: pointer;
+  }
+  
+  .menu-toggle span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--color-text);
+    transition: transform .2s, opacity .2s;
+  }
+  
+  .menu-toggle.is-open span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+  
+  .menu-toggle.is-open span:nth-child(2) { opacity: 0; }
+  
+  .menu-toggle.is-open span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+  
+  /* ========== PC 端：横向导航 ========== */
+  @media (min-width: 1024px) {
+    .header-nav {
+      position: static;
+      flex: 1;
+      flex-direction: row;
+      align-items: center;
+      gap: 24px;
+      padding: 0;
+      background: transparent;
+      overflow: visible;
+      transform: none;
+      visibility: visible;
+    }
+  
+    .nav-list {
+      flex-direction: row;
+      gap: 4px;
+      margin-right: auto;
+    }
+  
+    .nav-list a { padding: 8px 12px; }
+  
+    .contact-info {
+      flex-direction: row;
+      align-items: center;
+      gap: 16px;
+      padding-top: 0;
+      border-top: none;
+      white-space: nowrap;
+    }
+  
+    .menu-toggle { display: none; }
+  }
+  
+  /* ========== 页面主体占位 ========== */
+  .page-main {
+    padding: 40px 0;
+  }
+  
+  .page-main h1 { margin: 0 0 12px; font-size: 28px; }
