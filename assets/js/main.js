@@ -33,4 +33,33 @@
         closeNav();
       }
     });
+
+    /* 语言下拉 */
+    const langSwitcher = document.querySelector('.lang-switcher');
+    const langToggle = langSwitcher?.querySelector('.lang-toggle');
+
+    if (langSwitcher && langToggle) {
+      function closeLang() {
+        langSwitcher.classList.remove('is-open');
+        langToggle.setAttribute('aria-expanded', 'false');
+      }
+
+      langToggle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const isOpen = langSwitcher.classList.toggle('is-open');
+        langToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!langSwitcher.contains(e.target)) {
+          closeLang();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeLang();
+        }
+      });
+    }
   })();

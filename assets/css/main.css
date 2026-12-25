@@ -1,3 +1,6 @@
+/* 引入 Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double:wght@700&family=Inter:wght@400;500;600&display=swap');
+/* 荆南麦圆体若已上 Google Fonts，同样可在此引入；若未上，需自行托管或从官方获取 */
 /* ========== 基础变量 ========== */
 :root {
     --header-height: 64px;
@@ -8,6 +11,9 @@
     --color-bg: #ffffff;
     --container-max: 1200px;
     --radius: 8px;
+
+    --font-display: 'Bitcount Prop Double', 'Kingnam Maiyuan', 'PingFang SC', sans-serif;
+    --font-body: 'Inter', 'Noto Sans SC', 'PingFang SC', sans-serif;
   }
   
   @media (min-width: 1024px) {
@@ -26,6 +32,9 @@
     color: var(--color-text);
     background: var(--color-bg);
     line-height: 1.6;
+
+    font-family: var(--font-body);
+    font-weight: 400;
   }
   
   body.nav-open { overflow: hidden; }
@@ -86,6 +95,14 @@
     font-size: 12px;
     font-weight: 700;
   }
+
+  /* 网站名称 / Logo 文字 */
+  .logo-text {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 24px; /* PC 可适当加大 */
+    letter-spacing: 0.02em;
+  }
   
   /* ========== 导航抽屉（移动端默认） ========== */
   .header-nav {
@@ -143,6 +160,14 @@
     border-top: 1px solid var(--color-border);
     font-size: 14px;
     color: var(--color-muted);
+  }
+
+  /* 联系方式中的图标样式 */
+  .contact-info .iconfont {
+    font-size: 16px;        /* 图标大小，可微调 */
+    color: var(--color-primary); /* 使用你站点的主色，或改为 #646a73 */
+    margin-right: 6px;      /* 图标与文字之间的间距 */
+    vertical-align: -2px;   /* 微调垂直对齐，让图标和文字视觉上居中 */
   }
   
   .contact-info a {
@@ -234,3 +259,85 @@
   }
   
   .page-main h1 { margin: 0 0 12px; font-size: 28px; }
+
+  /* ========== 语言切换 ========== */
+.lang-switcher {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--color-text);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.lang-toggle:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.lang-arrow {
+  font-size: 12px;
+  transition: transform .2s;
+}
+
+.lang-switcher.is-open .lang-arrow {
+  transform: rotate(180deg);
+}
+
+/* 移动端：抽屉内展开为流内列表，避免被 overflow 裁剪 */
+.lang-menu {
+  display: none;
+  margin-top: 8px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.lang-switcher.is-open .lang-menu {
+  display: block;
+}
+
+.lang-menu a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.lang-menu a:hover {
+  background: #f2f3f5;
+  color: var(--color-primary);
+}
+
+.lang-menu a.is-active {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* PC 端：绝对定位下拉浮层 */
+@media (min-width: 1024px) {
+  .lang-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    min-width: 160px;
+    margin-top: 0;
+    padding: 6px;
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+    z-index: 1001;
+  }
+}
