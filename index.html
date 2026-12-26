@@ -1,11 +1,46 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>首页 - 我的网站</title>
+  <title>Plastic RC Toy Factory — Factory Direct, Light OEM on Existing Models</title>
+  <meta name="description" content="Factory-direct plastic RC toys: RC planes, drones, robot dogs, RC cars, dinos, AI talkies & mini cameras. EN71/ASTM/CE certified. Light OEM: logo, color, packaging, manual. MOQ from 300 pcs.">
+  
+  <link rel="canonical" href="https://toytob.com/en/">
+
+    <!-- 首屏主图预加载：替换为你的真实 WebP 路径 
+    <link rel="preload" as="image"
+    href="https://placehold.co/1600x900/12408f/ffffff?text=RC+Toy+Factory+Lineup"
+    fetchpriority="high">
+    -->
+  
   <link rel="stylesheet" href="assets/iconfont/iconfont.css">
   <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+
+   <!-- 结构化数据：替换工厂名、地址、联系方式 -->
+   <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Yoy To B",
+      "url": "https://toytob.com/",
+      "logo": "https://toytob.com/assets/images/logo.png",
+      "image": "https://toytob.com/assets/hero.webp",
+      "description": "Factory-direct plastic RC toy manufacturer. RC planes, drones, robot dogs, RC cars, RC dinos, AI talkies and mini cameras. Light OEM on existing models.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressLocality": "guangzhou"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "billzheng169@gmail.com",
+        "availableLanguage": ["English", "Spanish", "French", "German", "Arabic"]
+      }
+    }
+    </script>
 </head>
 <body>
 
@@ -13,9 +48,9 @@
     <div class="container header-inner">
 
       <!-- Logo -->
-      <a href="/" class="logo" aria-label="返回首页">
-        <!-- 有图片时用：<img src="assets/images/logo.png" alt="公司Logo"> -->
-        <img src="assets/images/logo/logo.png" alt="公司Logo">
+      <a href="/" class="logo" aria-label="Return to the homepage">
+        <!-- 有图片时用：<img src="assets/images/logo.png" alt="Company Logo"> -->
+        <img src="assets/images/logo/logo.png" alt="Company Logo">
         <!--
         <span class="logo-mark">LOGO</span>
         -->
@@ -24,15 +59,30 @@
 
       <!-- 导航 + 联系方式（移动端折叠为抽屉） -->
       <div class="header-nav" id="headerNav">
-        <nav class="main-nav" aria-label="主导航">
+        <nav class="main-nav" aria-label="Main navigation">
           <ul class="nav-list">
-            <li><a href="#" class="is-active">首页</a></li>
-            <li><a href="#">产品</a></li>
-            <li><a href="#">资质</a></li>
-            <li><a href="#">实力</a></li>
-            <li><a href="#">政策</a></li>
-            <li><a href="#">询盘</a></li>
-            <li><a href="#">博客</a></li>
+            <li><a href="#" class="is-active">Home</a></li>
+            <!li><a href="#">Products</a></li>
+
+            <!--产品二级菜单不要
+            <li class="menu-item has-dropdown">
+              <a href="/products">Products</a>
+              <ul class="dropdown">
+                <li><a href="/products/rc-airplanes">RC airplanes</a></li>
+                <li><a href="/products/quadcopter">quadcopter</a></li>
+                <li><a href="/products/robot-dog">robot dog</a></li>
+                <li><a href="/products/rc-car">RC car</a></li>
+                <li><a href="/products/rc-dinosaur">RC dinosaur</a></li>
+                <li><a href="/products/ai-walkie-talkie">AI walkie talkie</a></li>
+                <li><a href="/products/mini-camera">mini camera</a></li>                
+              </ul>
+            </li>
+            -->
+            <li><a href="#">Certificate</a></li>
+            <li><a href="#"> ‌Capability‌</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Inquiry</a></li>
+            <li><a href="#">Blog</a></li>
           </ul>
         </nav>
         <!--
@@ -50,9 +100,15 @@
             <i class="iconfont icon-email" aria-hidden="true">&#xe605;</i>
             billzheng169@gmail.com
           </a>
+          <!-- 道波：8618127417309 +86 191 2829 8846
           <a href="tel:+8619128298846">
             <i class="iconfont icon-phone" aria-hidden="true">&#xe8ea;</i>
             +86 191 2829 8846
+          </a>
+          -->
+          <a href="https://wa.me/8618127417309">
+            <i class="iconfont icon-phone" aria-hidden="true">&#xe8ea;</i>
+            +86 181 2741 7309
           </a>
         </div>
       </div>      
@@ -61,16 +117,17 @@
       <div class="lang-switcher">
         <button class="lang-toggle" type="button"
                 aria-haspopup="true" aria-expanded="false">
-          <span class="lang-current">简体中文</span>
+          <span class="lang-current">English</span>
           <span class="lang-arrow" aria-hidden="true">?</span>
         </button>
 
         <ul class="lang-menu" role="menu">
-          <li>
-            <a href="/zh-CN/index.html" hreflang="zh-CN" class="is-active">简体中文</a>
-          </li>
+
           <li>
             <a href="/en/index.html" hreflang="en">English</a>
+          </li>
+          <li>
+            <a href="/zh-CN/index.html" hreflang="zh-CN" class="is-active">简体中文</a>
           </li>
           <li>
             <a href="/ja/index.html" hreflang="ja">日本語</a>
@@ -80,20 +137,486 @@
 
       <!-- 汉堡按钮（仅移动端/平板显示） -->
       <button class="menu-toggle" type="button"
-              aria-label="打开菜单" aria-expanded="false" aria-controls="headerNav">
+              aria-label="Open the menu" aria-expanded="false" aria-controls="headerNav">
         <span></span><span></span><span></span>
       </button>
 
     </div>
   </header>
 
+  <!--
   <main class="page-main">
     <div class="container">
-      <h1>页面内容区域</h1>
-      <p>这里放首页的主体内容。</p>
+      <h1>Page content area</h1>
+      <p>Place the main content of the homepage here.</p>
     </div>
   </main>
+  -->
+
+  <main id="main">
+
+    <!-- ================= 首屏 Hero：单张静态主图，不轮播 ================= -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Plastic RC Toy Factory — Factory Direct, Light OEM on Existing Models</h1>
+          <p class="hero-sub">
+            RC planes, drones, robot dogs, RC cars, RC dinos, AI talkies &amp; mini cameras.
+            EN71 / ASTM / CE certified. In-house production with fast light customization.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#inquiry">Get Factory Price</a>
+            <a class="btn btn-ghost" href="#products">View Products</a>
+          </div>
+          <ul class="hero-badges">
+            <li>Factory Direct</li>
+            <li>MOQ from 300 pcs</li>
+            <li>Sampling 3–7 days</li>
+          </ul>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="/assets/images/home/lineup.png"
+            alt="Plastic RC toy factory product lineup: RC planes, drones, robot dogs and RC cars"
+            width="1600" height="900"
+            fetchpriority="high" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= 品类入口：只给入口，不铺目录 ================= -->
+    <section id="categories" class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2>Browse by Category</h2>
+          <p>Existing molds, ready for wholesale and light OEM. Full catalog and filters are on the products page.</p>
+        </header>
+
+        <div class="grid grid-4">
+          <a class="cat-card" href="/en/products/rc-planes-drones/">
+            <img src="/assets/images/home/RC_Planes_Drones.png"
+                 alt="RC planes and drones category" width="600" height="400" loading="lazy" decoding="async">
+            <div class="cat-body">
+              <h3>RC Planes &amp; Drones</h3>
+              <p>Factory direct · Light OEM available</p>
+              <span class="link-arrow">View Products →</span>
+            </div>
+          </a>
+
+          <a class="cat-card" href="/en/products/rc-cars-robots/">
+            <img src="/assets/images/home/RC_Cars_Robots.png"
+                 alt="RC cars and robot dogs category" width="600" height="400" loading="lazy" decoding="async">
+            <div class="cat-body">
+              <h3>RC Cars &amp; Robot Dogs</h3>
+              <p>In-house production · EN71/ASTM</p>
+              <span class="link-arrow">View Products →</span>
+            </div>
+          </a>
+
+          <a class="cat-card" href="/en/products/rc-dinos-interactive/">
+            <img src="/assets/images/home/rc_dinos_interactive.png"
+                 alt="RC dinosaurs and interactive toys category" width="600" height="400" loading="lazy" decoding="async">
+            <div class="cat-body">
+              <h3>RC Dinos &amp; Interactive Toys</h3>
+              <p>Existing molds · Custom packaging</p>
+              <span class="link-arrow">View Products →</span>
+            </div>
+          </a>
+
+          <a class="cat-card" href="/en/products/ai-talkies-mini-cameras/">
+            <img src="/assets/images/home/ai_talkies_mini_cameras.png"
+                 alt="AI talkies and mini cameras category" width="600" height="400" loading="lazy" decoding="async">
+            <div class="cat-body">
+              <h3>AI Talkies &amp; Mini Cameras</h3>
+              <p>Electronic RC toys · Battery documents available</p>
+              <span class="link-arrow">View Products →</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="section-foot">
+          <a class="btn btn-outline" href="/en/products/">View All Products →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 工厂实力：数字 + 轮播 ================= -->
+    <section id="factory" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <h2>Factory Direct — In-House Production, Not Trading</h2>
+          <p>Real workshop, real lines, real capacity. Replace these numbers with your actual figures.</p>
+        </header>
+
+        <ul class="stats">
+          <li><strong>12,000</strong><span>㎡ workshop</span></li>
+          <li><strong>8</strong><span>production lines</span></li>
+          <li><strong>200+</strong><span>staff</span></li>
+          <li><strong>500,000</strong><span>pcs monthly capacity</span></li>
+        </ul>
+
+        <div class="carousel-wrap">
+          <div class="carousel" id="factoryCarousel" aria-label="Factory photos">
+            <figure>
+              <img src="assets/images/home/workshop.png"
+                   alt="RC toy injection molding workshop" width="800" height="600"
+                   loading="eager" decoding="async">
+              <figcaption>Injection molding workshop</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/images/home/line.png"
+                   alt="RC toy assembly line" width="800" height="600"
+                   loading="lazy" decoding="async">
+              <figcaption>Assembly line</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/images/home/inspection.png"
+                   alt="RC toy quality inspection before shipment" width="800" height="600"
+                   loading="lazy" decoding="async">
+              <figcaption>Pre-shipment inspection</figcaption>
+            </figure>
+          </div>
+
+          <div class="carousel-nav">
+            <button type="button" class="carousel-btn" data-dir="-1" aria-label="Previous factory photo">?</button>
+            <button type="button" class="carousel-btn" data-dir="1" aria-label="Next factory photo">?</button>
+          </div>
+        </div>
+
+        <p class="factory-note">
+          In-house injection, assembly, packaging and QC · Pre-shipment inspection supported · Third-party inspection welcome
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= 主推产品：6–8 个，不铺全量 ================= -->
+    <section id="products" class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2>Featured Products</h2>
+          <p>Representative models from existing molds. Full catalog with filters on the products page.</p>
+        </header>
+
+        <div class="grid grid-3">
+          <article class="product-card">
+            <img src="/assets/images/home/4_Axis_Drone.png"
+                 alt="4-axis RC drone with retail packaging" width="400" height="400" loading="lazy" decoding="async">
+            <div class="product-body">
+              <h3>4-Axis RC Drone</h3>
+              <p class="meta">EN71 / ASTM / CE · MOQ 300 pcs</p>
+              <p class="tag">Light OEM: logo &amp; packaging</p>
+              <a class="btn btn-sm" href="#inquiry">Get Factory Price</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="/assets/images/home/RC_Robot_Dog.png"
+                 alt="RC robot dog toy for gift season" width="400" height="400" loading="lazy" decoding="async">
+            <div class="product-body">
+              <h3>RC Robot Dog</h3>
+              <p class="meta">EN71 / ASTM · MOQ 300 pcs</p>
+              <p class="tag">Light OEM: gift box &amp; color</p>
+              <a class="btn btn-sm" href="#inquiry">Get Factory Price</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="/assets/images/home/RC_Racing_Car.png"
+                 alt="RC racing car for wholesale" width="400" height="400" loading="lazy" decoding="async">
+            <div class="product-body">
+              <h3>RC Racing Car</h3>
+              <p class="meta">EN71 / CE · MOQ 300 pcs</p>
+              <p class="tag">Light OEM: sticker &amp; manual</p>
+              <a class="btn btn-sm" href="#inquiry">Get Factory Price</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="/assets/images/home/RC_Dinosaur.png"
+                 alt="RC dinosaur toy for kids" width="400" height="400" loading="lazy" decoding="async">
+            <div class="product-body">
+              <h3>RC Dinosaur</h3>
+              <p class="meta">EN71 / ASTM · MOQ 300 pcs</p>
+              <p class="tag">Light OEM: manual language</p>
+              <a class="btn btn-sm" href="#inquiry">Get Factory Price</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="/assets/images/home/AI_Talkie_Pair.png"
+                 alt="AI talkie pair electronic toy" width="400" height="400" loading="lazy" decoding="async">
+            <div class="product-body">
+              <h3>AI Talkie Pair</h3>
+              <p class="meta">CE / RoHS · MOQ 500 pcs</p>
+              <p class="tag">Light OEM: packaging</p>
+              <a class="btn btn-sm" href="#inquiry">Get Factory Price</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="/assets/images/home/Mini_Camera_Drone.png"
+                 alt="mini camera drone electronic RC toy" width="400" height="400" loading="lazy" decoding="async">
+            <div class="product-body">
+              <h3>Mini Camera Drone</h3>
+              <p class="meta">CE / FCC · MOQ 300 pcs</p>
+              <p class="tag">Light OEM: logo &amp; color</p>
+              <a class="btn btn-sm" href="#inquiry">Get Factory Price</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 轻定制：写清边界 ================= -->
+    <section id="light-oem" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <h2>Light OEM on Existing Models — No New Tooling Needed</h2>
+          <p>Fast changes on existing molds. We do not open new molds or redesign structure.</p>
+        </header>
+
+        <div class="oem-layout">
+          <div>
+            <h3 class="subhead">What we customize</h3>
+            <ul class="check-list">
+              <li>Logo printing / sticker</li>
+              <li>Product color &amp; remote color</li>
+              <li>Gift box / color box</li>
+              <li>Manual language</li>
+              <li>Outer carton shipping mark</li>
+              <li>Barcode, warning &amp; age label</li>
+              <li>Battery plug / charger spec</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="subhead">What we do not do</h3>
+            <ul class="cross-list">
+              <li>New mold opening</li>
+              <li>Structural redesign</li>
+              <li>Brand-new appearance development</li>
+            </ul>
+
+            <h3 class="subhead" style="margin-top:24px">Process</h3>
+            <ol class="steps">
+              <li>Select existing model</li>
+              <li>Confirm changes</li>
+              <li>Sampling 3–7 days</li>
+              <li>Bulk production</li>
+              <li>Inspection &amp; shipment</li>
+            </ol>
+          </div>
+        </div>
+
+        <p class="oem-note">
+          Send your logo, packaging artwork and target market requirements.
+          MOQ from 300 pcs depending on model. Sampling 3–7 days.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= 合作条款 ================= -->
+    <section id="terms" class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2>Factory Direct Terms</h2>
+        </header>
+
+        <ul class="terms-grid">
+          <li><strong>MOQ</strong><span>from 300 pcs per model</span></li>
+          <li><strong>Trial / mixed-SKU</strong><span>negotiable</span></li>
+          <li><strong>Sampling</strong><span>3–7 days</span></li>
+          <li><strong>Bulk lead time</strong><span>15–30 days</span></li>
+          <li><strong>Payment</strong><span>T/T, L/C, Trade Assurance</span></li>
+          <li><strong>Inspection</strong><span>Pre-shipment &amp; third-party supported</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 认证与品控 ================= -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <h2>Certified &amp; Quality Controlled</h2>
+          <p>Only list certifications you actually hold.</p>
+        </header>
+
+        <ul class="cert-list">
+          <li>EN71</li>
+          <li>ASTM F963</li>
+          <li>CE</li>
+          <li>RoHS</li>
+          <li>REACH</li>
+          <li>UN38.3 / MSDS for battery products</li>
+        </ul>
+
+        <p class="cert-note">
+          CE-RED / FCC available for electronic models by target market.
+          Pre-shipment inspection supported. Third-party inspection welcome.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= 询盘 ================= -->
+    <section id="inquiry" class="section">
+      <div class="container inquiry-layout">
+        <div>
+          <h2>Send Your Inquiry</h2>
+          <p>Tell us the category, quantity, target market and customization needs. We reply with factory price and light OEM options.</p>
+          <ul class="inquiry-points">
+            <li>Factory-direct quotation</li>
+            <li>Light OEM feasibility check</li>
+            <li>Sampling and lead time confirmation</li>
+          </ul>
+        </div>
+
+        <!-- 静态站需接后端：Formspree / Netlify Forms / 你的接口 -->
+        <form class="inquiry-form" id="inquiryForm" action="#" method="post" novalidate>
+          <div class="field">
+            <label for="name">Name *</label>
+            <input id="name" name="name" type="text" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="country">Country</label>
+            <input id="country" name="country" type="text" autocomplete="country-name">
+          </div>
+          <div class="field">
+            <label for="category">Product Category</label>
+            <select id="category" name="category">
+              <option value="">Select</option>
+              <option>RC Planes &amp; Drones</option>
+              <option>RC Cars &amp; Robot Dogs</option>
+              <option>RC Dinos &amp; Interactive Toys</option>
+              <option>AI Talkies &amp; Mini Cameras</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="quantity">Quantity</label>
+            <input id="quantity" name="quantity" type="text" placeholder="e.g. 500 pcs">
+          </div>
+          <div class="field">
+            <label for="custom">Customization Need</label>
+            <input id="custom" name="custom" type="text" placeholder="Logo, packaging, manual...">
+          </div>
+          <div class="field field-full">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <a href="https://wa.me/8619128298846?text=Hi%2C%20I%27m%20interested%20in%20your%20RC%20toys"
+   target="_blank" rel="noopener">
+            <button class="btn btn-primary field-full" type="submit">Send Inquiry</button>
+          </a>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 社交媒体 / 友情链接 ================= -->
+  <!--YOUR_PAGE、YOUR_CHANNEL、YOUR_ACCOUNT、your-wechat-id 换成真实账号。Facebook 主页 URL 可能是 https://www.facebook.com/yourpage；YouTube 频道用 https://www.youtube.com/@yourchannel；TikTok 用 https://www.tiktok.com/@youraccount。-->
+<section class="social-links" aria-labelledby="socialTitle">
+  <div class="container">
+    <h2 id="socialTitle" class="social-title">Follow Us</h2>
+    <p class="social-sub">Find our factory updates, new RC toys and wholesale offers.</p>
+
+    <ul class="social-list">
+      <li>
+        <a class="social-item" href="https://www.facebook.com/13927482944"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Visit our Facebook page">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4V14h2.7v8h3.4z"/></svg>
+          </span>
+          <span class="social-name">Facebook</span>
+        </a>
+      </li>      
+
+      <li>
+        <a class="social-item"
+           href="https://www.instagram.com/lihuang_smart_toys/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Visit our Instagram account">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22">
+              <rect x="3" y="3" width="18" height="18" rx="5"
+                    fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4"
+                      fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="social-name">Instagram</span>
+        </a>
+      </li>
+
+      <li>
+        <a class="social-item" href="https://www.youtube.com/@Lihuang1603"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Visit our YouTube channel">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.5v-7l6 3.5-6 3.5z"/></svg>
+          </span>
+          <span class="social-name">YouTube</span>
+        </a>
+      </li>
+
+      <li>
+        <a class="social-item" href="https://www.tiktok.com/@lihuang1603"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Visit our TikTok account">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M16.6 5.8a4.6 4.6 0 0 0 3.4 3.1v3a7.6 7.6 0 0 1-3.4-1v5.5a5.6 5.6 0 1 1-5.6-5.6c.3 0 .7 0 1 .1v3a2.6 2.6 0 1 0 1.8 2.5V2h3a4.6 4.6 0 0 0-.2 3.8z"/></svg>
+          </span>
+          <span class="social-name">TikTok</span>
+        </a>
+      </li>
+
+      <li>
+        <button class="social-item" type="button" id="wechatOpen"
+                aria-haspopup="dialog" aria-controls="wechatDialog"
+                aria-label="Show our WeChat QR code">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M9.3 4C5.3 4 2 6.7 2 10c0 1.9 1.1 3.6 2.8 4.7L4 17l2.6-1.3c.9.2 1.8.4 2.7.4h.5a5.6 5.6 0 0 1-.2-1.5c0-3.2 3.1-5.8 6.9-5.8h.5C16.4 5.8 13.1 4 9.3 4zm-2.5 4.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM16.5 10C13.5 10 11 12 11 14.5S13.5 19 16.5 19c.7 0 1.4-.1 2-.3l2 1-.5-1.8c1.2-.8 2-2.1 2-3.4C22 12 19.5 10 16.5 10zm-2 3.5a.8.8 0 1 1 0-1.6.8.8 0 0 1 0 1.6zm4 0a.8.8 0 1 1 0-1.6.8.8 0 0 1 0 1.6z"/></svg>
+          </span>
+          <span class="social-name">WeChat</span>
+        </button>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- WeChat 二维码弹窗 -->
+
+<div class="wechat-dialog" id="wechatDialog" role="dialog" aria-modal="true"
+     aria-labelledby="wechatTitle" hidden>
+  <div class="wechat-dialog-inner">
+    <button class="wechat-close" type="button" id="wechatClose" aria-label="Close WeChat QR code">×</button>
+    <h3 id="wechatTitle">Chat on WeChat</h3>
+    <img src="/assets/images/home/wechat-qr.png" alt="WeChat QR code for Your Factory Name"
+         width="220" height="220" loading="lazy" decoding="async">
+    <p>Scan the QR code to add us on WeChat.</p>
+    <p class="wechat-id">WeChat ID: <strong>ZHSQ498510192</strong></p>
+  </div>
+</div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>? <span id="year"></span> ToyToB. Plastic RC Toy Factory.</p>
+      <nav aria-label="Footer">
+        <a href="/en/products/">Products</a>
+        <a href="#factory">Factory</a>
+        <a href="#inquiry">Contact</a>
+      </nav>
+    </div>
+  </footer>  
 
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/home.js"></script>
 </body>
 </html>

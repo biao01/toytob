@@ -13,7 +13,7 @@
     --radius: 8px;
 
     --font-display: 'Bitcount Prop Double', 'Kingnam Maiyuan', 'PingFang SC', sans-serif;
-    --font-body: 'Inter', 'Noto Sans SC', 'PingFang SC', sans-serif;
+    --font-body: 'Inter', 'Noto Sans SC', 'PingFang SC', sans-serif;    
   }
   
   @media (min-width: 1024px) {
@@ -150,7 +150,36 @@
     color: var(--color-primary);
     font-weight: 600;
   }
+  /*导航条下拉菜单
+  .has-dropdown {
+    position: relative;
+  }
   
+  .dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 160px;
+    background: #fff;
+    list-style: none;
+    padding: 8px 0;
+    margin: 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
+    z-index: 999;
+  }
+  
+  .has-dropdown:hover .dropdown {
+    display: block;
+  }
+  
+  .dropdown li a {
+    display: block;
+    padding: 8px 16px;
+    white-space: nowrap;
+  }
+  */
+
   /* 联系方式 */
   .contact-info {
     display: flex;
