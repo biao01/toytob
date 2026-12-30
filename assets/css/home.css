@@ -125,6 +125,7 @@ a { color: var(--brand); }
   font-size: clamp(28px, 4vw, 44px);
   line-height: 1.15;
   margin: 0 0 16px;
+  color: var(--brand);
 }
 .hero-sub { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
@@ -151,6 +152,11 @@ a { color: var(--brand); }
   object-fit: cover;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
+}
+.hero-cert-line {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: var(--muted);
 }
 
 /* ---------- 按钮 ---------- */
@@ -412,6 +418,7 @@ a { color: var(--brand); }
   color: var(--muted);
   font-size: 14px;
 }
+/*
 .footer-inner {
   display: flex;
   justify-content: space-between;
@@ -421,6 +428,46 @@ a { color: var(--brand); }
 .footer-inner nav { display: flex; gap: 16px; }
 .footer-inner a { color: var(--muted); text-decoration: none; }
 .footer-inner a:hover { color: var(--brand); }
+*/
+
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.footer-col h3 {
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li {
+  margin-bottom: 6px;
+}
+
+.footer-col a {
+  color: var(--muted);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: var(--brand);
+}
 
 /* ---------- 社交媒体 / 友情链接 ---------- */
 .social-links {
